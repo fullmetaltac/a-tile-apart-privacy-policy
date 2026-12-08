@@ -1,35 +1,57 @@
----
-title: A Tile Apart — Privacy Policy
----
-
-# Privacy Policy
-
-**A Tile Apart** (`com.brokengames.mazepuzzle`) by **Broken Games**
+# Privacy Policy for A Tile Apart
 
 Last updated: December 8, 2026
 
-This policy explains how A Tile Apart ("the app", "we") handles information when you use it on Android.
+This Privacy Policy explains how Broken Games (“we”, “us”, or “our”) handles information when you use A Tile Apart (“the Game”).
 
-## Information we collect
+## Information We Collect
 
-None. The app does not collect, store on any server, or share personal or sensitive data. It has no user accounts, advertising, analytics or tracking SDKs, and it does not access your location, contacts, camera, microphone or files.
+A Tile Apart does not require account registration.
 
-## Data stored on your device
+The Game does not collect, transmit, or store any personal information on our servers. It does not use analytics or tracking services and does not access your location, contacts, camera, microphone, or files.
 
-The app saves your game progress (solved levels) and settings (sound volume) locally on your device using Android's standard app storage. This data never leaves your device and is not accessible to us. It is deleted when you clear the app's data or uninstall the app.
+## Data Stored on Your Device
 
-## Third-party services
+The Game saves the following information locally on your device:
 
-The app is distributed through Google Play. Google may collect information as described in the [Google Privacy Policy](https://policies.google.com/privacy). The app itself does not send any data to third parties.
+- Game progress, such as solved levels
+- Settings, such as sound volume
 
-## Children's privacy
+This information never leaves your device and is not accessible to us. It is deleted when you clear the Game’s data or uninstall the Game.
 
-The app is suitable for all ages. Because it collects no personal information, it does not knowingly collect data from children under 13 or any other age.
+## Advertising and Purchases
 
-## Changes to this policy
+A Tile Apart does not currently display third-party advertisements, offer in-app purchases, or sell personal information.
 
-If this policy changes, the updated version will be published on this page with a new "Last updated" date.
+## Third-Party Services
+
+The Game is distributed through Google Play. Google may process information about your device and app usage according to its own privacy policy:
+
+[Google Privacy Policy](https://policies.google.com/privacy)
+
+## Data Sharing
+
+We do not sell, rent, or share personal information, because the Game does not collect any.
+
+## Children’s Privacy
+
+A Tile Apart does not collect personal information from anyone, including children under the age of 13.
+
+If you have any questions about children’s privacy, please contact us using the email address below.
+
+## Your Rights
+
+Because the Game does not collect personal information, we hold no personal data about you. All game data stays on your device and can be deleted at any time by clearing the Game’s data or uninstalling the Game.
+
+## Security
+
+Game data is stored only on your device using standard Android app storage, which is not accessible to other apps.
+
+## Changes to This Policy
+
+We may update this Privacy Policy when the Game or its data practices change. The updated version will be published on this page with a revised “Last updated” date.
 
 ## Contact
 
-If you have questions about this policy, contact us at: **malkin.dmytro@gmail.com**
+Developer: Broken Games<br>
+Email: malkin.dmytro@gmail.com
