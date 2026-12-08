@@ -1,5 +1,5 @@
 ---
-title: Maze Puzzle — Privacy Policy
+Maze Puzzle — Privacy Policy
 ---
 
 # Privacy Policy
