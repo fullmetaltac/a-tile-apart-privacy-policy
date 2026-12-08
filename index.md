@@ -1,14 +1,14 @@
 ---
-Maze Puzzle — Privacy Policy
+title: A Tile Apart — Privacy Policy
 ---
 
 # Privacy Policy
 
-**Maze Puzzle** (`com.brokengames.mazepuzzle`) by **Broken Games**
+**A Tile Apart** (`com.brokengames.mazepuzzle`) by **Broken Games**
 
 Last updated: December 8, 2026
 
-This policy explains how Maze Puzzle ("the app", "we") handles information when you use it on Android.
+This policy explains how A Tile Apart ("the app", "we") handles information when you use it on Android.
 
 ## Information we collect
 
